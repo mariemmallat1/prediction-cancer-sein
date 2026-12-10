@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.pkl
+*.joblib
+.DS_Store
+# Le modèle du dashboard est versionné (léger, évite de réentraîner au lancement)
+!models/modele_cancer.joblib
