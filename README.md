@@ -1,4 +1,4 @@
-﻿# Projet-de-fin-d-ann-e-pr-diction-du-cancer-du-sein
+﻿# Projet de fin d'année prédiction du cancer du sein
 # Prédiction du cancer du sein — Projet de fin d'année 2025-2026
 
 Modèle d'aide à la décision pour distinguer les tumeurs **bénignes** et **malignes** à partir de mesures de biopsie (dataset *Breast Cancer Wisconsin (Diagnostic)*, 569 patients, 30 variables).
